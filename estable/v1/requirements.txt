@@ -1,0 +1,14 @@
+altgraph
+certifi
+macholib
+mkl-fft
+mkl-random
+mkl-service
+numpy
+pandas
+pycryptodome
+pyinstaller
+pyinstaller-hooks-contrib
+python-dateutil
+pytz
+six

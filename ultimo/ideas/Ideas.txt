@@ -1,0 +1,19 @@
+IDEA 1
+Calculo de la media con campo (cierre) CONFIGURABLE DISTINTA PARA LA COMPRA Y OTRA PARA LA VENTA.
+Doble Señal de Compra-Venta (una con la media de compra y de venta).
+Al hacer la etapa del trade, deberá elegir cual media utilizar dependiendo de si compra o vende
+
+IDEA 2
+Tomar los últimos 30 máximos y verificar si el precio de cierre es mayor al máximo de los últimos 30 máximos. Si se cumple, se marque en una columna extra "maximos 30 días" diciendo COMPRA. El valor 30 configurable. Se comporta parecido a la media.
+
+IDEA 3 (A TRABAJAR SEGUNDO)
+Dos medias: una normal (la de 10) y otra larga -50- (CONFIGURABLE) que sirve para filtrar las entradas (COMPRAS). Si el precio de compra está por debajo de la media larga, no puede comprar. Saltea los trades. Es para analizar la tendencia
+
+IDEA 4 (A TRABAJAR PRIMERO)
+Tanto para la compra como para la venta, nos vamos a fijar en el valor de APERTURA del día en el que EMITE la ORDEN. La orden pasa a ser ejecutada EL MISMO DIA que se emite, y todas las verificaciones son DEL MISMO DIA
+
+IDEA 5
+Evitar "señales falsas" tomando un trade largo (configurable, aprox 10 días de long). Se debe saltear el trade luego de ese trade. PISA TODO
+
+IDEA 6
+Si la media movil es mayor o igual a la de ayer y ante de ayer. Entonces compra. Sino venta. PARA LA SEÑAL COMPRA-VENTA
